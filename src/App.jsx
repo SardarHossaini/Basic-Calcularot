@@ -1,10 +1,10 @@
-import Home from "./files/Home";
-
+import Home from "./files/Home.jsx";
 function App() {
   return (
     <>
       <div className="App">
-        <Home />
+        <h1>sdfsdfs</h1>
+        {/* <Home /> */}
       </div>
     </>
   );
