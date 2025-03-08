@@ -1,3 +1,4 @@
+import { useState } from "react";
 const Home = () => {
   const [numbers, setNumbers] = useState([]);
   const handleClick = (value) => {

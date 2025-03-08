@@ -4,7 +4,7 @@ function App() {
     <>
       <div className="App">
         <h1>sdfsdfs</h1>
-        {/* <Home /> */}
+        <Home />
       </div>
     </>
   );
