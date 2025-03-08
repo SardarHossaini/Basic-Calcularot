@@ -1,0 +1,30 @@
+/* ----------- Base Style ----------------- */
+:root {
+  --white: rgba(255, 255, 255, 0.8);
+  --purple: #f1356d;
+}
+.Home {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  padding-bottom: 17px;
+}
+.blur {
+  backdrop-filter: blur(10px);
+  box-shadow: -3px 3px 10px 3px rgba(200, 200, 200, 0.5),
+    5px -5px 10px 3px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -2;
+}
+.border {
+  border: 2px solid rgba(255, 255, 255);
+  margin: 10px;
+  border-radius: 10px;
+  width: 94.5%;
+  height: 95.5%;
+  position: absolute;
+  z-index: -2;
+}
