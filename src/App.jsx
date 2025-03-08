@@ -1,7 +1,11 @@
+import Home from "./files/Home";
+
 function App() {
   return (
     <>
-      <h1>Let't start</h1>
+      <div className="App">
+        <Home />
+      </div>
     </>
   );
 }
