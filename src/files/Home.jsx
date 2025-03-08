@@ -1,4 +1,29 @@
 const Home = () => {
+  const [numbers, setNumbers] = useState([]);
+  const handleClick = (value) => {
+    setNumbers([...numbers, value]);
+  };
+  const handlereslt = () => {
+    const res = numbers
+      .join("")
+      .split(/(\D)/g)
+      .map((value) => (value.match(/\d/g) ? parseInt(value, 0) : value))
+      .reduce((acc, value, index, array) => {
+        switch (value) {
+          case "+":
+            return (acc = acc + array[index + 1]);
+          case "-":
+            return (acc = acc - array[index + 1]);
+          case "x":
+            return (acc = acc * array[index + 1]);
+          case "/":
+            return (acc = acc / array[index + 1]);
+          default:
+            return acc;
+        }
+      });
+    setNumbers([res]);
+  };
   return (
     <>
       <div className="Home">
